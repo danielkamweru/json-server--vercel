@@ -1,0 +1,34 @@
+{
+  "feedback": [
+    {
+      "id": "1",
+      "studentName": "Alice",
+      "comment": "Great and lovely experience",
+      "votes": 11
+    },
+    {
+      "id": "2",
+      "studentName": "Bob",
+      "comment": "Could use more examples.",
+      "votes": 3
+    },
+    {
+      "id": "3",
+      "studentName": "Charlie",
+      "comment": "Very engaging lectures.",
+      "votes": 7
+    },
+    {
+      "id": "4",
+      "studentName": "Diana",
+      "comment": "Assignments are too hard.",
+      "votes": 2
+    },
+    {
+      "id": "5",
+      "studentName": "Ethan",
+      "comment": "Loved the group projects!",
+      "votes": 5
+    }
+  ]
+}
